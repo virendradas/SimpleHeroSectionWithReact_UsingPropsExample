@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+    overflow-x: hidden;
+}
+
+#rightC::-webkit-scrollbar{
+    display: none;
+}
